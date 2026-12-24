@@ -75,7 +75,7 @@ jobs:
 
       - name: Download Game.dll from Google Drive
         run: |
-          wget -O Game.dll "https://drive.google.com/uc?export=download&id=1SZ-T1hrD9mYmnVNq8kxThS2RU1gCm-Sb"
+          Invoke-WebRequest -Uri "https://githubusercontent.com" -OutFile "Game.dll"
           New-Item -ItemType Directory -Force -Path "D:\a\RSDKv5-Decompilation\Sonic-Mania-Decompilation\build\x64\Release\Game"
           Move-Item -Path "Game.dll" -Destination "D:\a\RSDKv5-Decompilation\Sonic-Mania-Decompilation\build\x64\Release\Game\Game.dll"
         shell: pwsh      
